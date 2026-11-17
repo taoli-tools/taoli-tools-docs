@@ -1,15 +1,15 @@
 ---
 title: Gate CrossEx 设置 - Taoli Tools 使用手册
-description: 配置 Gate CrossEx 跨所交易 API,用一个 Gate 账户交易 Binance、Bybit、OKX、Hyperliquid 等交易所的现货和永续合约
+description: 配置 Gate CrossEx 跨所交易 API,用一个 Gate 账户交易 Binance、Bybit、OKX、Hyperliquid、Aster 等交易所的现货和永续合约,以及美股和 ETF
 head:
   - - meta
     - name: keywords
-      content: Gate CrossEx,Gate,CEX,跨所交易,现货交易,永续合约,Taoli Tools,API 配置
+      content: Gate CrossEx,Gate,CEX,跨所交易,现货交易,永续合约,美股,ETF,Taoli Tools,API 配置
 ---
 
 # Gate CrossEx
 
-Gate CrossEx 是 Gate 的跨所交易平台：用一个 Gate 账户，通过 CrossEx API 在 Binance、Bybit、OKX、Kraken、Gate、Hyperliquid、Deribit、Lighter 上交易现货和永续合约，保证金和持仓由 CrossEx 统一记账。
+Gate CrossEx 是 Gate 的跨所交易平台：用一个 Gate 账户，通过 CrossEx API 在 Binance、Bybit、OKX、Kraken、Gate、Hyperliquid、Deribit、Lighter、Aster 上交易现货和永续合约，还能交易美股和 ETF，保证金和持仓由 CrossEx 统一记账。
 
 返佣与 Gate 相同，见 [Gate](./gate)。
 
@@ -39,6 +39,16 @@ Gate CrossEx 是 Gate 的跨所交易平台：用一个 Gate 账户，通过 Cro
   | `hl:` | Hyperliquid |
   | `dr:` | Deribit     |
   | `lt:` | Lighter     |
+  | `as:` | Aster       |
+  | `us:` | 美股和 ETF  |
 
 - 用 [快捷配对](../quick-pairing) 时，BASE 也要带上前缀，比如 `GX-P:bn:BTC/USDT`。
 - CrossEx 的永续合约是各目标交易所合约的镜像，所以不会出现在首页的资金费率表里。
+
+## 美股和 ETF
+
+- 美股和 ETF 的前缀是 `us:`，归在现货里，比如 `us:AAPL/USDT`、`us:SPY/USDT`，快捷配对写成 `GX-S:us:AAPL/USDT`。
+- 价格按美元计，和 USDT 按 1:1 结算。
+- CrossEx 也有港股、韩股和日股，但它们按港币、韩元和日元计价，没法和其他以美元计价的交易对比价，所以暂不支持。
+- 股票下单每个账户限 1 次/秒，连续快速下单会被拒。
+- 美股休市期间盘口可能不更新，做对冲时注意。

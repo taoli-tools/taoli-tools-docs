@@ -89,7 +89,7 @@ A 会自动选中 Bitget 的 SIREN/USDT 永续合约，B 会自动选中 OKX DEX
 
 Gate 的 TradFi 品种也归在 `P` 里。
 
-Gate CrossEx 的 BASE 要带上目标交易所前缀，比如 `GX-P:bn:BTC/USDT`，前缀的含义见 [Gate CrossEx](./exchange-setup/gate-crossex)。
+Gate CrossEx 的 BASE 要带上目标交易所前缀，比如 `GX-P:bn:BTC/USDT`，前缀的含义见 [Gate CrossEx](./exchange-setup/gate-crossex)。Gate CrossEx 的美股和 ETF 归在 `S` 里，比如 `GX-S:us:AAPL/USDT`。
 
 ### Perp DEX
 

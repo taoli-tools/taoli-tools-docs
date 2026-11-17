@@ -70,7 +70,7 @@ Taoli Tools 是一个半自动化的 U 本位对冲套利工具，其核心功�
 | [Bitget](exchange-setup/bitget.md)             | ✅       | ✅   | ✅       | ✅     |
 | [Backpack](exchange-setup/backpack.md)         | ✅       | ✅   | ✅       | ✅     |
 | [Gate](exchange-setup/gate.md)                 | ✅       | ✅   | ✅       | ✅     |
-| [Gate CrossEx](exchange-setup/gate-crossex.md) | ✅       | ✅   |          |        |
+| [Gate CrossEx](exchange-setup/gate-crossex.md) | ✅       | ✅   |          | ✅     |
 | [KuCoin](exchange-setup/ku-coin.md)            | ✅       | ✅   |          | ✅     |
 | [HTX](exchange-setup/htx.md)                   | ✅       | ✅   |          | ✅     |
 | [MEXC](exchange-setup/mexc.md)                 | ✅       | ✅   |          | ✅     |
