@@ -102,7 +102,7 @@ Gate CrossEx 的 BASE 要带上目标交易所前缀，比如 `GX-P:bn:BTC/USDT`
 | `PM` | Polymarket        | `P`        |
 | `ON` | Ondo Perps        | `P`        |
 | `GR` | Grvt              | `S` `P`    |
-| `EX` | Extended          | `P`        |
+| `EX` | Extended          | `S` `P`    |
 | `AC` | Arcus             | `P`        |
 
 ### DEX
