@@ -16,9 +16,9 @@
     "prepare": "command -v prek >/dev/null 2>&1 && prek install || true"
   },
   "dependencies": {
-    "vitepress": "^1.6.4"
+    "vitepress": "2.0.0-alpha.21"
   },
   "devDependencies": {
-    "wrangler": "^4.111.0"
+    "wrangler": "4.169.1"
   }
 }
