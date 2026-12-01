@@ -9,12 +9,6 @@ head:
 
 # Kraken
 
-返佣：40%，限注册后 90 天
-
-邀请码：`sk24f3kp`
-
-邀请链接：[https://invite.kraken.com/JDNW/flejwu9y](https://invite.kraken.com/JDNW/flejwu9y)
-
 Kraken 的现货和合约需要分别创建 API Key。
 
 1. 开通合约交易权限 [https://pro.kraken.com/app/trade/futures-btc-usd-perp](https://pro.kraken.com/app/trade/futures-btc-usd-perp)
