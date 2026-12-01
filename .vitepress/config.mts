@@ -1,4 +1,20 @@
+import { execFileSync } from "node:child_process";
 import { defineConfig } from "vitepress";
+
+// Cloudflare Pages 构建时是浅克隆，git log 只能看到最新一次提交，
+// 导致所有页面的 lastUpdated 都变成最新提交的时间。构建前先补全历史。
+if (process.env.CF_PAGES) {
+  try {
+    const shallow = execFileSync("git", ["rev-parse", "--is-shallow-repository"], {
+      encoding: "utf8",
+    }).trim();
+    if (shallow === "true") {
+      execFileSync("git", ["fetch", "--unshallow"], { stdio: "inherit" });
+    }
+  } catch (e) {
+    console.warn("补全 git 历史失败，lastUpdated 可能不准确:", e);
+  }
+}
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
