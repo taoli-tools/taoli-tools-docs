@@ -91,6 +91,8 @@ Gate 的 TradFi 品种也归在 `P` 里。
 
 Gate CrossEx 的 BASE 要带上目标交易所前缀，比如 `GX-P:bn:BTC/USDT`，前缀的含义见 [Gate CrossEx](./exchange-setup/gate-crossex)。Gate CrossEx 的美股和 ETF 归在 `S` 里，比如 `GX-S:us:AAPL/USDT`。
 
+Gate、Binance、Backpack 和 Gate CrossEx 的美股都归在 `S` 里，BASE 统一带 `us:` 前缀，比如 `GT-S:us:AAPL/USDT`、`BN-S:us:AAPL/USDC`、`BP-S:us:AAPL/USDC`。
+
 ### Perp DEX
 
 | 短码 | 交易所            | 可用类型码 |

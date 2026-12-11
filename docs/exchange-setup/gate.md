@@ -1,10 +1,10 @@
 ---
 title: Gate 设置 - Taoli Tools 使用手册
-description: 配置 Gate 交易所 API,支持现货、合约和杠杆交易,最高 70% 返佣
+description: 配置 Gate 交易所 API,支持现货、合约、杠杆交易和美股,最高 70% 返佣
 head:
   - - meta
     - name: keywords
-      content: Gate,CEX,现货交易,永续合约,杠杆交易,Taoli Tools,API 配置
+      content: Gate,CEX,现货交易,永续合约,杠杆交易,美股,Taoli Tools,API 配置
 ---
 
 # Gate
@@ -43,3 +43,17 @@ head:
 8. Gate 市价买入现货（或现货杠杆）传入的参数是 U 的数量，而不是币的数量，所以可能会导致实际成交数量和设置的 Size 略微有些出入。
 
 9. API 的 TradFi 功能需要先在交易所里同意相关条款才会出现。TradFi 的关仓和开仓 Size 如果不一致，可能会导致 P&L 计算出错。
+
+## 美股
+
+Gate 的美股是券商托管的真实股票，和现货里的代币化股票（xStock）不是一回事。
+
+- 美股归在现货里，BASE 带 `us:` 前缀，比如 `us:AAPL/USDT`、`us:SPY/USDT`，快捷配对写成 `GT-S:us:AAPL/USDT`。
+- 第一次使用前要先在 Gate App 里开通股票交易。
+- 股票账户是独立的资金账户，要先把 USDT 从现货账户划转到股票账户才能买入。设置页里的余额显示为「Gate Stock」。
+- 价格按美元计，和 USDT 按 1:1 结算。只支持美股，港股、韩股和日股按当地货币计价，没法和其他以美元计价的交易对比价。
+- 只能先买后卖，不能做空。
+- 市价单在夜盘也能成交。
+- 股票下单频率限制比较严，被限制时 Taoli Tools 会自动等待重试，下单可能会慢几秒。
+- 股票盘口靠轮询获取，同时运行的 Gate 美股交易对不要超过 9 个，否则盘口刷新不及时，会提示价格过期而不下单。
+- 美股没有 K 线。
